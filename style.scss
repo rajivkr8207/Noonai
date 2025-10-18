@@ -1,0 +1,408 @@
+@font-face {
+  font-family: f1;
+  src: url(./fonts/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2);
+}
+
+@font-face {
+  font-family: f2;
+  src: url(./fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2);
+}
+
+* {
+  margin: 0%;
+  padding: 0%;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  color: white;
+  font-family: f2;
+  overflow-x: hidden;
+}
+
+@mixin flex-between() {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+@mixin flex-center($gap: 0.6rem) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: $gap;
+}
+
+@mixin cus-btn() {
+  padding: 0.8rem 1.2rem;
+  border-radius: 3.125rem;
+  @include flex-center();
+  border: 2px solid #4e4d50;
+  text-transform: capitalize;
+  font-size: 1rem;
+  background-color: transparent;
+  color: transparent;
+  background-image: linear-gradient(180deg, #535353 0%, #ffffff 100%);
+  background-clip: text;
+}
+
+header {
+  nav {
+    padding: 1.3rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid white;
+
+    .logo {
+      font-size: 2rem;
+      @include flex-center();
+    }
+
+    .menu {
+      @include cus-btn();
+    }
+  }
+}
+
+main {
+  #view1 {
+    width: 100%;
+    height: 90vh;
+    position: relative;
+    .hero {
+      .top-center {
+        @include flex-center(1rem);
+        flex-direction: column;
+        margin-top: 5rem;
+        padding: 2rem;
+        position: relative;
+        // background-color: red;
+        z-index: 20;
+        h1 {
+          font-size: 5rem;
+        }
+        p {
+          font-size: 1rem;
+          line-height: 1.3;
+          text-align: center;
+        }
+        button {
+          @include cus-btn();
+        }
+      }
+      .video-container {
+        width: 100%;
+        position: absolute;
+        bottom: 0%;
+        overflow: hidden;
+        @include flex-center();
+        z-index: 10;
+
+        // max-width: 800px;
+        // padding: 20px;
+      }
+    }
+  }
+
+  #view2 {
+    width: 100%;
+    padding: 3.15;
+    @include flex-center();
+    .card {
+      width: 25rem;
+      height: 10rem;
+      background-image: url(./images/cardbg.webp);
+      background-position: center;
+      background-size: cover;
+      display: flex;
+      justify-content: start;
+      align-items: center;
+      gap: 1rem;
+      .img {
+        padding: 20px;
+        img {
+          width: 7rem;
+        }
+      }
+
+      .details {
+        display: flex;
+        align-items: start;
+        flex-direction: column;
+        gap: 0.5rem;
+        button {
+          @include cus-btn();
+          letter-spacing: 1px;
+          font-size: 1rem;
+          background-image: url(./images/btn-bg.webp);
+          background-size: cover;
+        }
+        .name {
+          font-size: 2rem;
+        }
+      }
+    }
+  }
+
+  #view3,
+  #view4 {
+    padding: 6rem 0;
+    .top-title {
+      text-align: center;
+      @include flex-center(1.5rem);
+      flex-direction: column;
+      h1 {
+        font-size: 3rem;
+
+        span {
+          color: transparent;
+          background-image: linear-gradient(
+            90deg,
+            rgba(240, 199, 142, 1) 0%,
+            rgba(233, 143, 129, 1) 100%
+          );
+          background-clip: text;
+        }
+      }
+      p {
+        opacity: 0.6;
+      }
+      button {
+        @include cus-btn();
+      }
+    }
+  }
+
+  #view4 {
+    background-image: url(./images/bg-mob.png);
+    background-position: 50% 100%;
+    background-size: 100%;
+    background-repeat: no-repeat;
+  }
+
+  #view5 {
+    padding: 3.125rem;
+    @include flex-center(2rem);
+    flex-direction: column;
+    .work-card {
+      padding: 1rem;
+      border-radius: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+      width: 100%;
+      background-image: url(./images/block-bg.jpg);
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: 100% 100%;
+      border: 2px solid #4e4d5065;
+
+      .bgimg {
+        position: relative;
+        img {
+          width: 100%;
+        }
+
+        .all-chats {
+          width: 100%;
+          position: absolute;
+          display: flex;
+          flex-direction: column;
+          gap: 0.4rem;
+          margin-top: 0.8rem;
+          top: 10%;
+
+          img {
+            width: 50%;
+            transition: all 0.3s ease;
+          }
+          img:hover {
+            scale: 1.1;
+          }
+          .rightimg {
+            display: flex;
+            justify-content: end;
+            align-items: center;
+          }
+          .leftimg {
+            display: flex;
+            justify-content: start;
+            align-items: center;
+          }
+        }
+      }
+      .btm-data {
+        @include flex-center(2rem);
+        flex-direction: column;
+        align-items: start;
+
+        h2 {
+          font-size: 2.5rem;
+
+          span {
+            color: transparent;
+            background-image: linear-gradient(
+              90deg,
+              rgba(240, 199, 142, 1) 0%,
+              rgba(233, 143, 129, 1) 100%
+            );
+            background-clip: text;
+          }
+        }
+
+        p {
+          width: 80%;
+          opacity: 0.6;
+          font-size: 1rem;
+        }
+
+        button {
+          @include cus-btn();
+        }
+      }
+    }
+  }
+
+  #view6 {
+    @include flex-center(2rem);
+    padding: 20px;
+    // overflow-y: auto;
+
+    .card {
+      width: 90%;
+      border: 2px solid rgba(110, 110, 110, 0.37);
+      background-image: url(./images/partners-bg.338eeed9.png);
+      background-position: center;
+      background-size: cover;
+      border-radius: 20px;
+      padding: 3rem 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 1rem;
+      flex-shrink: 0;
+
+      img {
+        width: 6rem;
+        margin: 0 auto;
+      }
+
+      .data {
+        @include flex-center();
+        flex-direction: column;
+
+        h1 {
+          font-size: 2.3rem;
+        }
+        p {
+          font-size: 1rem;
+          opacity: 0.6;
+        }
+      }
+    }
+  }
+  #view7 {
+    padding: 2rem;
+
+    .top-head {
+      padding: 2rem;
+      @include flex-center();
+
+      flex-direction: column;
+      gap: 2rem;
+      h2 {
+        font-size: 2.5rem;
+        text-align: center;
+        span {
+          color: transparent;
+          background-image: linear-gradient(
+            90deg,
+            rgba(240, 199, 142, 1) 0%,
+            rgba(233, 143, 129, 1) 100%
+          );
+          background-clip: text;
+        }
+      }
+      p {
+        width: 70%;
+        text-align: center;
+        opacity: 0.6;
+      }
+    }
+
+    .ai-all-card {
+      padding: 20px;
+      @include flex-center(1.3rem);
+      flex-direction: column;
+      .ai-card {
+        width: 100%;
+        // background-color: pink;
+        padding: .8rem;
+        border-radius: 1.2rem;
+        @include flex-center();
+        flex-direction: column;
+        text-align: center;
+        border: 2px solid #4e4d5065;
+        background-image: url(./images/workforce-block-1.png);
+        background-size: cover;
+        background-position: 100% 100%;
+        background-repeat: no-repeat;
+        overflow: hidden;
+        .top {
+          @include flex-center(2rem);
+          flex-direction: column;
+          .head {
+            font-size: 1.5rem;
+          }
+          .para {
+            font-size: 1rem;
+            opacity: 0.6;
+            line-height: 1.2;
+          }
+        }
+
+        .btn-img {
+          width: 100%;
+          height: 15rem;
+          position: relative;
+          background-image: url(./images/workforce.png);
+          background-size: cover;
+          background-position: 100% 100%;
+          background-repeat: no-repeat;
+          overflow: hidden;
+
+          .circle {
+            width: 80%;
+            position: absolute;
+            bottom: -35%;
+            left: -25%;
+          }
+
+          .all-task {
+            width: 80%;
+            position: absolute;
+            right: -5%;
+            top: 10%;
+
+            img {
+              width: 13rem;
+            }
+          }
+        }
+        .btn-img2{
+            width: 100%;
+          height: 15rem;
+          position: relative;
+          background-image: url(./images/workforce-block-item-2.png);
+          background-size: cover;
+          background-position: 100% 100%;
+          background-repeat: no-repeat;
+          overflow: hidden;
+        }
+      }
+    }
+  }
+}

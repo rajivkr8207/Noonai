@@ -1,0 +1,442 @@
+@font-face {
+  font-family: f1;
+  src: url(./fonts/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2);
+}
+@font-face {
+  font-family: f2;
+  src: url(./fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2);
+}
+* {
+  margin: 0%;
+  padding: 0%;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  color: white;
+  font-family: f2;
+  overflow-x: hidden;
+}
+
+header nav {
+  padding: 1.3rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid white;
+}
+header nav .logo {
+  font-size: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+}
+header nav .menu {
+  padding: 0.8rem 1.2rem;
+  border-radius: 3.125rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  border: 2px solid #4e4d50;
+  text-transform: capitalize;
+  font-size: 1rem;
+  background-color: transparent;
+  color: transparent;
+  background-image: linear-gradient(180deg, #535353 0%, #ffffff 100%);
+  -webkit-background-clip: text;
+          background-clip: text;
+}
+
+main #view1 {
+  width: 100%;
+  height: 90vh;
+  position: relative;
+}
+main #view1 .hero .top-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  flex-direction: column;
+  margin-top: 5rem;
+  padding: 2rem;
+  position: relative;
+  z-index: 20;
+}
+main #view1 .hero .top-center h1 {
+  font-size: 5rem;
+}
+main #view1 .hero .top-center p {
+  font-size: 1rem;
+  line-height: 1.3;
+  text-align: center;
+}
+main #view1 .hero .top-center button {
+  padding: 0.8rem 1.2rem;
+  border-radius: 3.125rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  border: 2px solid #4e4d50;
+  text-transform: capitalize;
+  font-size: 1rem;
+  background-color: transparent;
+  color: transparent;
+  background-image: linear-gradient(180deg, #535353 0%, #ffffff 100%);
+  -webkit-background-clip: text;
+          background-clip: text;
+}
+main #view1 .hero .video-container {
+  width: 100%;
+  position: absolute;
+  bottom: 0%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  z-index: 10;
+}
+main #view2 {
+  width: 100%;
+  padding: 3.15;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+}
+main #view2 .card {
+  width: 25rem;
+  height: 10rem;
+  background-image: url(./images/cardbg.webp);
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 1rem;
+}
+main #view2 .card .img {
+  padding: 20px;
+}
+main #view2 .card .img img {
+  width: 7rem;
+}
+main #view2 .card .details {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+main #view2 .card .details button {
+  padding: 0.8rem 1.2rem;
+  border-radius: 3.125rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  border: 2px solid #4e4d50;
+  text-transform: capitalize;
+  font-size: 1rem;
+  background-color: transparent;
+  color: transparent;
+  background-image: linear-gradient(180deg, #535353 0%, #ffffff 100%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  letter-spacing: 1px;
+  font-size: 1rem;
+  background-image: url(./images/btn-bg.webp);
+  background-size: cover;
+}
+main #view2 .card .details .name {
+  font-size: 2rem;
+}
+main #view3,
+main #view4 {
+  padding: 6rem 0;
+}
+main #view3 .top-title,
+main #view4 .top-title {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  flex-direction: column;
+}
+main #view3 .top-title h1,
+main #view4 .top-title h1 {
+  font-size: 3rem;
+}
+main #view3 .top-title h1 span,
+main #view4 .top-title h1 span {
+  color: transparent;
+  background-image: linear-gradient(90deg, rgb(240, 199, 142) 0%, rgb(233, 143, 129) 100%);
+  -webkit-background-clip: text;
+          background-clip: text;
+}
+main #view3 .top-title p,
+main #view4 .top-title p {
+  opacity: 0.6;
+}
+main #view3 .top-title button,
+main #view4 .top-title button {
+  padding: 0.8rem 1.2rem;
+  border-radius: 3.125rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  border: 2px solid #4e4d50;
+  text-transform: capitalize;
+  font-size: 1rem;
+  background-color: transparent;
+  color: transparent;
+  background-image: linear-gradient(180deg, #535353 0%, #ffffff 100%);
+  -webkit-background-clip: text;
+          background-clip: text;
+}
+main #view4 {
+  background-image: url(./images/bg-mob.png);
+  background-position: 50% 100%;
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+main #view5 {
+  padding: 3.125rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-direction: column;
+}
+main #view5 .work-card {
+  padding: 1rem;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+  width: 100%;
+  background-image: url(./images/block-bg.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: 100% 100%;
+  border: 2px solid rgba(78, 77, 80, 0.3960784314);
+}
+main #view5 .work-card .bgimg {
+  position: relative;
+}
+main #view5 .work-card .bgimg img {
+  width: 100%;
+}
+main #view5 .work-card .bgimg .all-chats {
+  width: 100%;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-top: 0.8rem;
+  top: 10%;
+}
+main #view5 .work-card .bgimg .all-chats img {
+  width: 50%;
+  transition: all 0.3s ease;
+}
+main #view5 .work-card .bgimg .all-chats img:hover {
+  scale: 1.1;
+}
+main #view5 .work-card .bgimg .all-chats .rightimg {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+main #view5 .work-card .bgimg .all-chats .leftimg {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+main #view5 .work-card .btm-data {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-direction: column;
+  align-items: start;
+}
+main #view5 .work-card .btm-data h2 {
+  font-size: 2.5rem;
+}
+main #view5 .work-card .btm-data h2 span {
+  color: transparent;
+  background-image: linear-gradient(90deg, rgb(240, 199, 142) 0%, rgb(233, 143, 129) 100%);
+  -webkit-background-clip: text;
+          background-clip: text;
+}
+main #view5 .work-card .btm-data p {
+  width: 80%;
+  opacity: 0.6;
+  font-size: 1rem;
+}
+main #view5 .work-card .btm-data button {
+  padding: 0.8rem 1.2rem;
+  border-radius: 3.125rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  border: 2px solid #4e4d50;
+  text-transform: capitalize;
+  font-size: 1rem;
+  background-color: transparent;
+  color: transparent;
+  background-image: linear-gradient(180deg, #535353 0%, #ffffff 100%);
+  -webkit-background-clip: text;
+          background-clip: text;
+}
+main #view6 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  padding: 20px;
+}
+main #view6 .card {
+  width: 90%;
+  border: 2px solid rgba(110, 110, 110, 0.37);
+  background-image: url(./images/partners-bg.338eeed9.png);
+  background-position: center;
+  background-size: cover;
+  border-radius: 20px;
+  padding: 3rem 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+main #view6 .card img {
+  width: 6rem;
+  margin: 0 auto;
+}
+main #view6 .card .data {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  flex-direction: column;
+}
+main #view6 .card .data h1 {
+  font-size: 2.3rem;
+}
+main #view6 .card .data p {
+  font-size: 1rem;
+  opacity: 0.6;
+}
+main #view7 {
+  padding: 2rem;
+}
+main #view7 .top-head {
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  flex-direction: column;
+  gap: 2rem;
+}
+main #view7 .top-head h2 {
+  font-size: 2.5rem;
+  text-align: center;
+}
+main #view7 .top-head h2 span {
+  color: transparent;
+  background-image: linear-gradient(90deg, rgb(240, 199, 142) 0%, rgb(233, 143, 129) 100%);
+  -webkit-background-clip: text;
+          background-clip: text;
+}
+main #view7 .top-head p {
+  width: 70%;
+  text-align: center;
+  opacity: 0.6;
+}
+main #view7 .ai-all-card {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.3rem;
+  flex-direction: column;
+}
+main #view7 .ai-all-card .ai-card {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 1.2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  flex-direction: column;
+  text-align: center;
+  border: 2px solid rgba(78, 77, 80, 0.3960784314);
+  background-image: url(./images/workforce-block-1.png);
+  background-size: cover;
+  background-position: 100% 100%;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+main #view7 .ai-all-card .ai-card .top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-direction: column;
+}
+main #view7 .ai-all-card .ai-card .top .head {
+  font-size: 1.5rem;
+}
+main #view7 .ai-all-card .ai-card .top .para {
+  font-size: 1rem;
+  opacity: 0.6;
+  line-height: 1.2;
+}
+main #view7 .ai-all-card .ai-card .btn-img {
+  width: 100%;
+  height: 15rem;
+  position: relative;
+  background-image: url(./images/workforce.png);
+  background-size: cover;
+  background-position: 100% 100%;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+main #view7 .ai-all-card .ai-card .btn-img .circle {
+  width: 80%;
+  position: absolute;
+  bottom: -35%;
+  left: -25%;
+}
+main #view7 .ai-all-card .ai-card .btn-img .all-task {
+  width: 80%;
+  position: absolute;
+  right: -5%;
+  top: 10%;
+}
+main #view7 .ai-all-card .ai-card .btn-img .all-task img {
+  width: 13rem;
+}
+main #view7 .ai-all-card .ai-card .btn-img2 {
+  width: 100%;
+  height: 15rem;
+  position: relative;
+  background-image: url(./images/workforce-block-item-2.png);
+  background-size: cover;
+  background-position: 100% 100%;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}/*# sourceMappingURL=style.css.map */
